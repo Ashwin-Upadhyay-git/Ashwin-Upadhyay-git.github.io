@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name='robots' content='max-image-preview:large' />
+<script>(function(){var t='light';try{var s=localStorage.getItem('jongo-theme');if(s==='dark'||s==='light'){t=s;}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}}catch(e){}document.documentElement.setAttribute('data-theme',t);})();</script>
+	<title>JONGO &#8211; Building digital experiences. Engineering what&#039;s next.</title>
+<link rel='dns-prefetch' href='//localhost' />
+<link rel="alternate" type="application/rss+xml" title="JONGO &raquo; Feed" href="https://ashwin-upadhyay-git.github.io/feed/" />
+<link rel="alternate" type="application/rss+xml" title="JONGO &raquo; Comments Feed" href="https://ashwin-upadhyay-git.github.io/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://ashwin-upadhyay-git.github.io/wp-json/oembed/1.0/embed?url=http%3A%2F%2Flocalhost%3A8881%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://ashwin-upadhyay-git.github.io/wp-json/oembed/1.0/embed?url=http%3A%2F%2Flocalhost%3A8881%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-site-logo-inline-css">
+.wp-block-site-logo{box-sizing:border-box;line-height:0}.wp-block-site-logo a{display:inline-block;line-height:0}.wp-block-site-logo.is-default-size img{height:auto;width:120px}.wp-block-site-logo img{height:auto;max-width:100%}.wp-block-site-logo a,.wp-block-site-logo img{border-radius:inherit}.wp-block-site-logo.aligncenter{margin-left:auto;margin-right:auto;text-align:center}:root :where(.wp-block-site-logo.is-style-rounded){border-radius:9999px}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/site-logo/style.min.css */
+</style>
+<style id="wp-block-navigation-link-inline-css">
+.wp-block-navigation .wp-block-navigation-item__label{overflow-wrap:break-word}.wp-block-navigation .wp-block-navigation-item__description{display:none}.link-ui-tools{outline:1px solid #f0f0f0;padding:8px}.link-ui-block-inserter{padding-top:8px}.link-ui-block-inserter__back{margin-left:8px;text-transform:uppercase}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/navigation-link/style.min.css */
+</style>
+<style id="wp-block-navigation-inline-css">
+.wp-block-navigation{position:relative}.wp-block-navigation ul{margin-bottom:0;margin-left:0;margin-top:0;padding-left:0}.wp-block-navigation ul,.wp-block-navigation ul li{list-style:none}.wp-block-navigation .wp-block-navigation-item{align-items:center;background-color:inherit;display:flex;position:relative}.wp-block-navigation .wp-block-navigation-item .wp-block-navigation__submenu-container:empty{display:none}.wp-block-navigation .wp-block-navigation-item__content{display:block;z-index:1}.wp-block-navigation .wp-block-navigation-item__content.wp-block-navigation-item__content{color:inherit}.wp-block-navigation.has-text-decoration-underline .wp-block-navigation-item__content,.wp-block-navigation.has-text-decoration-underline .wp-block-navigation-item__content:active,.wp-block-navigation.has-text-decoration-underline .wp-block-navigation-item__content:focus{text-decoration:underline}.wp-block-navigation.has-text-decoration-line-through .wp-block-navigation-item__content,.wp-block-navigation.has-text-decoration-line-through .wp-block-navigation-item__content:active,.wp-block-navigation.has-text-decoration-line-through .wp-block-navigation-item__content:focus{text-decoration:line-through}.wp-block-navigation :where(a),.wp-block-navigation :where(a:active),.wp-block-navigation :where(a:focus){text-decoration:none}.wp-block-navigation .wp-block-navigation__submenu-icon{align-self:center;background-color:inherit;border:none;color:currentColor;display:inline-block;font-size:inherit;height:.6em;line-height:0;margin-left:.25em;padding:0;width:.6em}.wp-block-navigation .wp-block-navigation__submenu-icon svg{stroke:currentColor;display:inline-block;height:inherit;margin-top:.075em;width:inherit}.wp-block-navigation{--navigation-layout-justification-setting:flex-start;--navigation-layout-direction:row;--navigation-layout-wrap:wrap;--navigation-layout-justify:flex-start;--navigation-layout-align:center}.wp-block-navigation.is-vertical{--navigation-layout-direction:column;--navigation-layout-justify:initial;--navigation-layout-align:flex-start;text-align:var(--navigation-layout-text-align,inherit)}.wp-block-navigation.is-vertical .wp-block-navigation-item__content{text-align:inherit}.wp-block-navigation.is-vertical .wp-block-navigation-item:not(.open-always)>.wp-block-navigation__submenu-container{text-align:initial}.wp-block-navigation.no-wrap{--navigation-layout-wrap:nowrap}.wp-block-navigation.items-justified-center{--navigation-layout-justification-setting:center;--navigation-layout-justify:center;--navigation-layout-text-align:center}.wp-block-navigation.items-justified-center.is-vertical{--navigation-layout-align:center}.wp-block-navigation.items-justified-right{--navigation-layout-justification-setting:flex-end;--navigation-layout-justify:flex-end;--navigation-layout-text-align:end}.wp-block-navigation.items-justified-right.is-vertical{--navigation-layout-align:flex-end}.wp-block-navigation.items-justified-space-between{--navigation-layout-justification-setting:space-between;--navigation-layout-justify:space-between}:where(.wp-block-navigation) ul li{padding:0}.wp-block-navigation .has-child .wp-block-navigation__submenu-container{align-items:normal;background-color:inherit;color:inherit;display:flex;flex-direction:column;opacity:0;position:absolute;z-index:2}@media not (prefers-reduced-motion){.wp-block-navigation .has-child .wp-block-navigation__submenu-container{transition:opacity .1s linear}}.wp-block-navigation .has-child .wp-block-navigation__submenu-container{height:0;overflow:hidden;visibility:hidden;width:0}.wp-block-navigation .has-child .wp-block-navigation__submenu-container>.wp-block-navigation-item>.wp-block-navigation-item__content{display:flex;flex-grow:1;padding:.5em 1em}.wp-block-navigation .has-child .wp-block-navigation__submenu-container>.wp-block-navigation-item>.wp-block-navigation-item__content .wp-block-navigation__submenu-icon{margin-left:auto;margin-right:0}.wp-block-navigation .has-child .wp-block-navigation__submenu-container .wp-block-navigation-item__content{margin:0}.wp-block-navigation .has-child .wp-block-navigation__submenu-container{left:-1px;top:100%}@media (min-width:782px){.wp-block-navigation .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container{left:100%;top:-1px}.wp-block-navigation .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container:before{background:transparent;content:"";display:block;height:100%;position:absolute;right:100%;width:.5em}.wp-block-navigation .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-icon{margin-right:.25em}.wp-block-navigation .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-icon svg{transform:rotate(-90deg)}}@media (hover:hover){.wp-block-navigation .has-child:not(.open-on-click):not(.open-always):hover>.wp-block-navigation__submenu-container{height:auto;min-width:200px;opacity:1;overflow:visible;visibility:visible;width:auto}}.wp-block-navigation .has-child:not(.open-always) .wp-block-navigation-submenu__toggle[aria-expanded=true]~.wp-block-navigation__submenu-container,.wp-block-navigation .has-child:not(.open-on-click):not(.open-on-hover-click):not(.open-always):focus-within>.wp-block-navigation__submenu-container{height:auto;min-width:200px;opacity:1;overflow:visible;visibility:visible;width:auto}.wp-block-navigation .has-child.open-always{align-items:var(--navigation-layout-align,initial);flex-direction:var(--navigation-layout-direction,initial);flex-wrap:var(--navigation-layout-wrap,wrap);gap:var(--wp--style--block-gap,2em)}.wp-block-navigation .has-child.open-always,.wp-block-navigation .has-child.open-always .wp-block-navigation-item{justify-content:var(--navigation-layout-justify,initial)}.wp-block-navigation .has-child.open-always .wp-block-navigation__submenu-container,.wp-block-navigation .has-child.open-always.wp-block-navigation-submenu{gap:var(--wp--style--block-gap,2em)}.wp-block-navigation .has-child.open-always .wp-block-navigation-item,.wp-block-navigation .has-child.open-always .wp-block-navigation__submenu-container,.wp-block-navigation .has-child.open-always.wp-block-navigation-submenu{padding-bottom:0;padding-top:0}.wp-block-navigation .has-child.open-always .wp-block-navigation__submenu-container{padding-left:var(--wp--style--block-gap,2em);padding-right:var(--wp--style--block-gap,2em)}.wp-block-navigation .has-child.open-always .wp-block-navigation__submenu-container .wp-block-navigation-item__content{padding:0}.wp-block-navigation .has-child.open-always .wp-block-navigation__submenu-container>.wp-block-navigation-item>.wp-block-navigation-item__content,.wp-block-navigation .has-child.open-always>.wp-block-navigation-item__content{flex-grow:0}.wp-block-navigation .has-child.open-always>.wp-block-navigation__submenu-container{background-color:transparent;border:none;box-shadow:none!important;color:inherit;flex-basis:100%;height:auto;opacity:1;overflow:visible;position:static;visibility:visible;width:auto}.wp-block-navigation.has-background .has-child .wp-block-navigation__submenu-container{left:0;top:100%}@media (min-width:782px){.wp-block-navigation.has-background .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container{left:100%;top:0}}.wp-block-navigation-submenu{display:flex;position:relative}.wp-block-navigation-submenu .wp-block-navigation__submenu-icon svg{stroke:currentColor}button.wp-block-navigation-item__content{background-color:transparent;border:none;color:currentColor;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-align:left;text-transform:inherit}.wp-block-navigation-submenu__toggle{cursor:pointer}.wp-block-navigation-submenu__toggle[aria-expanded=true]+.wp-block-navigation__submenu-icon>svg,.wp-block-navigation-submenu__toggle[aria-expanded=true]>svg{transform:rotate(180deg)}.wp-block-navigation-item.open-on-click .wp-block-navigation-submenu__toggle{padding-left:0;padding-right:.85em}.wp-block-navigation-item.open-on-click .wp-block-navigation-submenu__toggle+.wp-block-navigation__submenu-icon{margin-left:-.6em;pointer-events:none}.wp-block-navigation-item.open-on-click button.wp-block-navigation-item__content:not(.wp-block-navigation-submenu__toggle){padding:0}.wp-block-navigation .wp-block-page-list,.wp-block-navigation__container,.wp-block-navigation__responsive-close,.wp-block-navigation__responsive-container,.wp-block-navigation__responsive-container-content,.wp-block-navigation__responsive-dialog{gap:inherit}:where(.wp-block-navigation.has-background .wp-block-navigation-item a:not(.wp-element-button)),:where(.wp-block-navigation.has-background .wp-block-navigation-submenu a:not(.wp-element-button)){padding:.5em 1em}:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item a:not(.wp-element-button)),:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-submenu a:not(.wp-element-button)),:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-submenu button.wp-block-navigation-item__content),:where(.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-pages-list__item button.wp-block-navigation-item__content){padding:.5em 1em}.wp-block-navigation.items-justified-right .wp-block-navigation__container .has-child .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-right .wp-block-page-list>.has-child .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-space-between .wp-block-page-list>.has-child:last-child .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-space-between>.wp-block-navigation__container>.has-child:last-child .wp-block-navigation__submenu-container{left:auto;right:0}.wp-block-navigation.items-justified-right .wp-block-navigation__container .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-right .wp-block-page-list>.has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-space-between .wp-block-page-list>.has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-space-between>.wp-block-navigation__container>.has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container{left:-1px;right:-1px}@media (min-width:782px){.wp-block-navigation.items-justified-right .wp-block-navigation__container .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-right .wp-block-page-list>.has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-space-between .wp-block-page-list>.has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,.wp-block-navigation.items-justified-space-between>.wp-block-navigation__container>.has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container{left:auto;right:100%}}.wp-block-navigation:not(.has-background) .wp-block-navigation__submenu-container{background-color:#fff;border:1px solid rgba(0,0,0,.15)}.wp-block-navigation.has-background .wp-block-navigation__submenu-container{background-color:inherit}.wp-block-navigation:not(.has-text-color) .wp-block-navigation__submenu-container{color:#000}.wp-block-navigation__container{align-items:var(--navigation-layout-align,initial);display:flex;flex-direction:var(--navigation-layout-direction,initial);flex-wrap:var(--navigation-layout-wrap,wrap);justify-content:var(--navigation-layout-justify,initial);list-style:none;margin:0;padding-left:0}.wp-block-navigation__container .is-responsive{display:none}.wp-block-navigation__container:only-child,.wp-block-page-list:only-child{flex-grow:1}@keyframes overlay-menu__fade-in-animation{0%{opacity:0;transform:translateY(.5em)}to{opacity:1;transform:translateY(0)}}.wp-block-navigation__responsive-container{bottom:0;display:none;left:0;position:fixed;right:0;top:0}.wp-block-navigation__responsive-container :where(.wp-block-navigation-item a){color:inherit}.wp-block-navigation__responsive-container .wp-block-navigation__responsive-container-content{align-items:var(--navigation-layout-align,initial);display:flex;flex-direction:var(--navigation-layout-direction,initial);flex-wrap:var(--navigation-layout-wrap,wrap);justify-content:var(--navigation-layout-justify,initial)}.wp-block-navigation__responsive-container:not(.is-menu-open.is-menu-open){background-color:inherit!important;color:inherit!important}.wp-block-navigation__responsive-container.is-menu-open{background-color:inherit;display:flex;flex-direction:column}@media not (prefers-reduced-motion){.wp-block-navigation__responsive-container.is-menu-open{animation:overlay-menu__fade-in-animation .1s ease-out;animation-fill-mode:forwards}}.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay){padding:clamp(1rem,var(--wp--style--root--padding-top),20rem) clamp(1rem,var(--wp--style--root--padding-right),20rem) clamp(1rem,var(--wp--style--root--padding-bottom),20rem) clamp(1rem,var(--wp--style--root--padding-left),20rem)}.wp-block-navigation__responsive-container.is-menu-open{overflow:auto;z-index:100000}.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__responsive-container-content{padding-top:calc(2rem + 24px)}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content{align-items:var(--navigation-layout-justification-setting,inherit);display:flex;flex-direction:column;flex-wrap:nowrap;overflow:visible;text-align:var(--navigation-layout-text-align,inherit)}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation__container,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-page-list{justify-content:flex-start}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-icon{display:none}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .has-child .wp-block-navigation__submenu-container{border:none;height:auto;min-width:200px;opacity:1;overflow:initial;padding-left:2rem;padding-right:2rem;position:static;visibility:visible;width:auto}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation__container,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-container{gap:inherit}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation__submenu-container{padding-top:var(--wp--style--block-gap,2em);text-align:inherit}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation-item__content{padding:0;text-align:inherit}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation-item,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-navigation__container,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-container-content .wp-block-page-list{align-items:var(--navigation-layout-justification-setting,initial);display:flex;flex-direction:column}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation-item,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation-item .wp-block-navigation__submenu-container,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__container,.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-page-list{background:transparent!important;color:inherit!important}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation-item .wp-block-navigation__submenu-container{box-shadow:none!important}.wp-block-navigation__responsive-container.is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container{left:auto;right:auto}.wp-block-navigation__responsive-container.disable-default-overlay .wp-block-navigation__overlay-container{display:none;width:100%}.wp-block-navigation__responsive-container.disable-default-overlay .wp-block-navigation__responsive-close{max-width:none}.wp-block-navigation__responsive-container.disable-default-overlay.is-menu-open .wp-block-navigation__responsive-container-content>:not(.wp-block-navigation__overlay-container){display:none}.wp-block-navigation__responsive-container.disable-default-overlay.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__overlay-container{display:block}.wp-block-navigation__responsive-container.disable-default-overlay.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__overlay-container .wp-block-navigation__submenu-container{left:0;right:auto}@media (min-width:600px){.wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open){background-color:inherit;display:block;position:relative;width:100%;z-index:auto}.wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) .wp-block-navigation__responsive-container-close{display:none}.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container.wp-block-navigation__submenu-container{left:0}}.wp-block-navigation:not(.has-background) .wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay){background-color:#fff}.wp-block-navigation:not(.has-text-color) .wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay){color:#000}.wp-block-navigation__toggle_button_label{font-size:1rem;font-weight:700}.wp-block-navigation__responsive-container-close,.wp-block-navigation__responsive-container-open{background:transparent;border:none;color:currentColor;cursor:pointer;margin:0;padding:0;text-transform:inherit;vertical-align:middle}.wp-block-navigation__responsive-container-close svg,.wp-block-navigation__responsive-container-open svg{fill:currentColor;display:block;height:24px;pointer-events:none;width:24px}.wp-block-navigation__responsive-container-open{display:flex}.wp-block-navigation__responsive-container-open.wp-block-navigation__responsive-container-open.wp-block-navigation__responsive-container-open{font-family:inherit;font-size:inherit;font-weight:inherit}@media (min-width:600px){.wp-block-navigation__responsive-container-open:not(.always-shown){display:none}}.wp-block-navigation__responsive-container-close{position:absolute;right:0;top:0;z-index:2}.wp-block-navigation__responsive-container-close.wp-block-navigation__responsive-container-close.wp-block-navigation__responsive-container-close{font-family:inherit;font-size:inherit;font-weight:inherit}.disable-default-overlay .wp-block-navigation__responsive-container-close{right:clamp(1rem,var(--wp--style--root--padding-left),20rem);top:clamp(1rem,var(--wp--style--root--padding-left),20rem)}.wp-block-navigation__responsive-close{width:100%}.has-modal-open .wp-block-navigation__responsive-close{margin-left:auto;margin-right:auto;max-width:var(--wp--style--global--wide-size,100%)}.wp-block-navigation__responsive-close:focus{outline:none}.is-menu-open .wp-block-navigation__responsive-close,.is-menu-open .wp-block-navigation__responsive-container-content,.is-menu-open .wp-block-navigation__responsive-dialog{box-sizing:border-box}.wp-block-navigation__responsive-dialog{position:relative}.has-modal-open .admin-bar .is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-dialog{margin-top:46px}@media (min-width:782px){.has-modal-open .admin-bar .is-menu-open:where(:not(.disable-default-overlay)) .wp-block-navigation__responsive-dialog{margin-top:32px}}html.has-modal-open{overflow:hidden}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/navigation/style.min.css */
+</style>
+<style id="wp-block-button-inline-css">
+.wp-block-button__link{align-content:center;box-sizing:border-box;cursor:pointer;display:inline-block;height:100%;overflow-wrap:anywhere;text-align:center;word-break:normal}.wp-block-button__link.aligncenter{text-align:center}.wp-block-button__link.alignright{text-align:right}:where(.wp-block-button__link){border-radius:9999px;box-shadow:none;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-button[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons>.wp-block-button.has-custom-width{max-width:none}.wp-block-buttons>.wp-block-button.has-custom-width .wp-block-button__link{width:100%}.wp-block-buttons>.wp-block-button.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons>.wp-block-button[class*=wp-block-button__width]{width:calc(var(--wp--block-button--width)*1% - var(--wp--style--block-gap, .5em)*(1 - var(--wp--block-button--width)/100))}.wp-block-buttons>.wp-block-button.wp-block-button__width-25{width:calc(25% - var(--wp--style--block-gap, .5em)*.75)}.wp-block-buttons>.wp-block-button.wp-block-button__width-50{width:calc(50% - var(--wp--style--block-gap, .5em)*.5)}.wp-block-buttons>.wp-block-button.wp-block-button__width-75{width:calc(75% - var(--wp--style--block-gap, .5em)*.25)}.wp-block-buttons>.wp-block-button.wp-block-button__width-100{flex-basis:100%;width:100%}.wp-block-buttons.is-vertical>.wp-block-button[class*=wp-block-button__width]{width:calc(var(--wp--block-button--width)*1%)}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-25{width:25%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-50{width:50%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-75{width:75%}.wp-block-button.is-style-squared,.wp-block-button__link.wp-block-button.is-style-squared{border-radius:0}.wp-block-button.no-border-radius,.wp-block-button__link.no-border-radius{border-radius:0!important}:root :where(.wp-block-button .wp-block-button__link.is-style-outline),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link){border:2px solid;padding:.667em 1.333em}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-text-color)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color)){color:currentColor}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-background)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-background)){background-color:transparent;background-image:none}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/button/style.min.css */
+</style>
+<style id="wp-block-buttons-inline-css">
+.wp-block-buttons{box-sizing:border-box}.wp-block-buttons.is-vertical{flex-direction:column}.wp-block-buttons.is-vertical>.wp-block-button:last-child{margin-bottom:0}.wp-block-buttons>.wp-block-button{display:inline-block;margin:0}.wp-block-buttons.is-content-justification-left{justify-content:flex-start}.wp-block-buttons.is-content-justification-left.is-vertical{align-items:flex-start}.wp-block-buttons.is-content-justification-center{justify-content:center}.wp-block-buttons.is-content-justification-center.is-vertical{align-items:center}.wp-block-buttons.is-content-justification-right{justify-content:flex-end}.wp-block-buttons.is-content-justification-right.is-vertical{align-items:flex-end}.wp-block-buttons.is-content-justification-space-between{justify-content:space-between}.wp-block-buttons.aligncenter{text-align:center}.wp-block-buttons:not(.is-content-justification-space-between,.is-content-justification-right,.is-content-justification-left,.is-content-justification-center) .wp-block-button.aligncenter{margin-left:auto;margin-right:auto;width:100%}.wp-block-buttons[style*=text-decoration] .wp-block-button,.wp-block-buttons[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons .wp-block-button__link{width:100%}.wp-block-button.aligncenter{text-align:center}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/buttons/style.min.css */
+</style>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:var(--wp--style--block-background-padding,1.25em 2.375em)}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:normal}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/columns/style.min.css */
+</style>
+<style id="wp-block-separator-inline-css">
+@charset "UTF-8";.wp-block-separator{border:none;border-top:2px solid}:root :where(.wp-block-separator.is-style-dots){height:auto;line-height:1;text-align:center}:root :where(.wp-block-separator.is-style-dots):before{color:currentColor;content:"···";font-family:serif;font-size:1.5em;letter-spacing:2em;padding-left:2em}.wp-block-separator.is-style-dots{background:none!important;border:none!important}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/separator/style.min.css */
+</style>
+<style id="wp-block-post-content-inline-css">
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/post-content/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}
+/*# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--primary: #C4412D;--wp--preset--color--background: #F4F2ED;--wp--preset--color--surface: #ECEAE4;--wp--preset--color--card: #FAF8F4;--wp--preset--color--ink: #202124;--wp--preset--color--muted: #62656A;--wp--preset--color--line: #DEDDD6;--wp--preset--color--primary-soft: #F5E2DC;--wp--preset--color--orange: #A85607;--wp--preset--color--amber: #8A6B00;--wp--preset--color--cyan: #07708E;--wp--preset--color--green: #137A55;--wp--preset--color--deep: #17191C;--wp--preset--color--on-deep: #F3F1EC;--wp--preset--color--on-deep-muted: #A9ADB3;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--gradient--spectrum: linear-gradient(90deg, #FF5A5F 0%, #FF8A00 22%, #FDB300 40%, #00C8F0 68%, #2ED795 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--display: clamp(38px, 2.375rem + ((1vw - 3.2px) * 1.667), 54px);--wp--preset--font-size--headline: clamp(29px, 1.813rem + ((1vw - 3.2px) * 0.938), 38px);--wp--preset--font-size--statement: clamp(22px, 1.375rem + ((1vw - 3.2px) * 0.625), 28px);--wp--preset--font-size--title: clamp(19px, 1.188rem + ((1vw - 3.2px) * 0.208), 21px);--wp--preset--font-size--lead: clamp(18px, 1.125rem + ((1vw - 3.2px) * 0.313), 21px);--wp--preset--font-size--body: clamp(16px, 1rem + ((1vw - 3.2px) * 0.052), 16.5px);--wp--preset--font-size--ui: 15px;--wp--preset--font-size--numeral: 15px;--wp--preset--font-size--label: 12px;--wp--preset--font-family--plus-jakarta-sans: "Plus Jakarta Sans", sans-serif;--wp--preset--font-family--inter: "Inter", sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--spacing--xxs: 4px;--wp--preset--spacing--xs: 8px;--wp--preset--spacing--sm: 12px;--wp--preset--spacing--md: 16px;--wp--preset--spacing--lg: 24px;--wp--preset--spacing--xl: 32px;--wp--preset--spacing--xxl: 48px;--wp--preset--spacing--xxxl: 64px;--wp--preset--spacing--huge: 96px;--wp--preset--spacing--giant: 128px;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);--wp--custom--rounded--sm: 6px;--wp--custom--rounded--md: 10px;--wp--custom--rounded--lg: 14px;--wp--custom--rounded--pill: 999px;}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 1120px;--wp--style--global--wide-size: 1280px; }:where(body) { margin: 0; }.wp-site-blocks { padding-top: var(--wp--style--root--padding-top); padding-bottom: var(--wp--style--root--padding-bottom); }.has-global-padding { padding-right: var(--wp--style--root--padding-right); padding-left: var(--wp--style--root--padding-left); }.has-global-padding > .alignfull { margin-right: calc(var(--wp--style--root--padding-right) * -1); margin-left: calc(var(--wp--style--root--padding-left) * -1); }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) { padding-right: 0; padding-left: 0; }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) > .alignfull { margin-left: 0; margin-right: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 1.25rem; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 1.25rem; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 1.25rem;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 1.25rem;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 1.25rem;}:root :where(.is-layout-grid){gap: 1.25rem;}.is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: var(--wp--preset--color--background);color: var(--wp--preset--color--ink);font-family: var(--wp--preset--font-family--inter);font-size: var(--wp--preset--font-size--body);font-weight: 400;letter-spacing: -0.006em;line-height: 1.68;--wp--style--root--padding-top: 0px;--wp--style--root--padding-right: clamp(1.25rem, 5vw, 3rem);--wp--style--root--padding-bottom: 0px;--wp--style--root--padding-left: clamp(1.25rem, 5vw, 3rem);}a:where(:not(.wp-element-button)){color: var(--wp--preset--color--ink);text-decoration: underline;}:root :where(a:where(:not(.wp-element-button)):hover){color: var(--wp--preset--color--primary);}:root :where(a:where(:not(.wp-element-button)):focus-visible){color: var(--wp--preset--color--primary);}h1, h2, h3, h4, h5, h6{color: var(--wp--preset--color--ink);font-family: var(--wp--preset--font-family--plus-jakarta-sans);font-weight: 600;letter-spacing: -0.024em;line-height: 1.14;}h1{font-size: var(--wp--preset--font-size--display);font-weight: 700;letter-spacing: -0.03em;line-height: 1.06;}h2{font-size: var(--wp--preset--font-size--headline);font-weight: 600;letter-spacing: -0.024em;line-height: 1.14;}h3{font-size: var(--wp--preset--font-size--title);font-weight: 600;letter-spacing: -0.012em;line-height: 1.3;}h4{font-size: var(--wp--preset--font-size--body);font-weight: 600;letter-spacing: -0.008em;line-height: 1.4;}:root :where(.wp-element-button, .wp-block-button__link){background-color: var(--wp--preset--color--ink);border-radius: 6px;border-width: 0;color: var(--wp--preset--color--card);font-family: var(--wp--preset--font-family--inter);font-size: var(--wp--preset--font-size--ui);font-style: inherit;font-weight: 600;letter-spacing: 0;line-height: 1.2;padding-top: 15px;padding-right: 26px;padding-bottom: 15px;padding-left: 26px;text-decoration: none;text-transform: inherit;}:root :where(.wp-element-button:hover, .wp-block-button__link:hover){background-color: var(--wp--preset--color--primary);color: var(--wp--preset--color--card);}:root :where(.wp-element-button:focus-visible, .wp-block-button__link:focus-visible){outline-color: var(--wp--preset--color--primary);outline-offset: 2px;outline-style: solid;outline-width: 2px;}:root :where(.wp-element-button:active, .wp-block-button__link:active){background-color: var(--wp--preset--color--primary);}:root :where(.wp-element-caption, .wp-block-audio figcaption, .wp-block-embed figcaption, .wp-block-gallery figcaption, .wp-block-image figcaption, .wp-block-table figcaption, .wp-block-video figcaption){color: var(--wp--preset--color--muted);font-size: var(--wp--preset--font-size--label);}label{color: var(--wp--preset--color--muted);font-family: var(--wp--preset--font-family--inter);font-size: var(--wp--preset--font-size--ui);font-weight: 500;letter-spacing: 0;}textarea, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url]){background-color: var(--wp--preset--color--card);border-radius: 6px;border-color: var(--wp--preset--color--line);border-width: 1px;border-style: solid;color: var(--wp--preset--color--ink);font-family: var(--wp--preset--font-family--inter);font-size: var(--wp--preset--font-size--ui);font-weight: 400;line-height: 1.5;padding-top: 13px;padding-right: 15px;padding-bottom: 13px;padding-left: 15px;}:root :where(textarea:focus, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url]):focus){border-color: var(--wp--preset--color--primary);outline-color: var(--wp--preset--color--primary);outline-offset: 2px;outline-style: solid;outline-width: 1px;}select{background-color: var(--wp--preset--color--card);border-radius: 6px;border-color: var(--wp--preset--color--line);border-width: 1px;border-style: solid;color: var(--wp--preset--color--ink);font-family: var(--wp--preset--font-family--inter);font-size: var(--wp--preset--font-size--ui);font-weight: 400;line-height: 1.5;padding-top: 13px;padding-right: 15px;padding-bottom: 13px;padding-left: 15px;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-color{color: var(--wp--preset--color--primary) !important;}.has-background-color{color: var(--wp--preset--color--background) !important;}.has-surface-color{color: var(--wp--preset--color--surface) !important;}.has-card-color{color: var(--wp--preset--color--card) !important;}.has-ink-color{color: var(--wp--preset--color--ink) !important;}.has-muted-color{color: var(--wp--preset--color--muted) !important;}.has-line-color{color: var(--wp--preset--color--line) !important;}.has-primary-soft-color{color: var(--wp--preset--color--primary-soft) !important;}.has-orange-color{color: var(--wp--preset--color--orange) !important;}.has-amber-color{color: var(--wp--preset--color--amber) !important;}.has-cyan-color{color: var(--wp--preset--color--cyan) !important;}.has-green-color{color: var(--wp--preset--color--green) !important;}.has-deep-color{color: var(--wp--preset--color--deep) !important;}.has-on-deep-color{color: var(--wp--preset--color--on-deep) !important;}.has-on-deep-muted-color{color: var(--wp--preset--color--on-deep-muted) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-background-color{background-color: var(--wp--preset--color--primary) !important;}.has-background-background-color{background-color: var(--wp--preset--color--background) !important;}.has-surface-background-color{background-color: var(--wp--preset--color--surface) !important;}.has-card-background-color{background-color: var(--wp--preset--color--card) !important;}.has-ink-background-color{background-color: var(--wp--preset--color--ink) !important;}.has-muted-background-color{background-color: var(--wp--preset--color--muted) !important;}.has-line-background-color{background-color: var(--wp--preset--color--line) !important;}.has-primary-soft-background-color{background-color: var(--wp--preset--color--primary-soft) !important;}.has-orange-background-color{background-color: var(--wp--preset--color--orange) !important;}.has-amber-background-color{background-color: var(--wp--preset--color--amber) !important;}.has-cyan-background-color{background-color: var(--wp--preset--color--cyan) !important;}.has-green-background-color{background-color: var(--wp--preset--color--green) !important;}.has-deep-background-color{background-color: var(--wp--preset--color--deep) !important;}.has-on-deep-background-color{background-color: var(--wp--preset--color--on-deep) !important;}.has-on-deep-muted-background-color{background-color: var(--wp--preset--color--on-deep-muted) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-border-color{border-color: var(--wp--preset--color--primary) !important;}.has-background-border-color{border-color: var(--wp--preset--color--background) !important;}.has-surface-border-color{border-color: var(--wp--preset--color--surface) !important;}.has-card-border-color{border-color: var(--wp--preset--color--card) !important;}.has-ink-border-color{border-color: var(--wp--preset--color--ink) !important;}.has-muted-border-color{border-color: var(--wp--preset--color--muted) !important;}.has-line-border-color{border-color: var(--wp--preset--color--line) !important;}.has-primary-soft-border-color{border-color: var(--wp--preset--color--primary-soft) !important;}.has-orange-border-color{border-color: var(--wp--preset--color--orange) !important;}.has-amber-border-color{border-color: var(--wp--preset--color--amber) !important;}.has-cyan-border-color{border-color: var(--wp--preset--color--cyan) !important;}.has-green-border-color{border-color: var(--wp--preset--color--green) !important;}.has-deep-border-color{border-color: var(--wp--preset--color--deep) !important;}.has-on-deep-border-color{border-color: var(--wp--preset--color--on-deep) !important;}.has-on-deep-muted-border-color{border-color: var(--wp--preset--color--on-deep-muted) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-spectrum-gradient-background{background: var(--wp--preset--gradient--spectrum) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-display-font-size{font-size: var(--wp--preset--font-size--display) !important;}.has-headline-font-size{font-size: var(--wp--preset--font-size--headline) !important;}.has-statement-font-size{font-size: var(--wp--preset--font-size--statement) !important;}.has-title-font-size{font-size: var(--wp--preset--font-size--title) !important;}.has-lead-font-size{font-size: var(--wp--preset--font-size--lead) !important;}.has-body-font-size{font-size: var(--wp--preset--font-size--body) !important;}.has-ui-font-size{font-size: var(--wp--preset--font-size--ui) !important;}.has-numeral-font-size{font-size: var(--wp--preset--font-size--numeral) !important;}.has-label-font-size{font-size: var(--wp--preset--font-size--label) !important;}.has-plus-jakarta-sans-font-family{font-family: var(--wp--preset--font-family--plus-jakarta-sans) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:root :where(.wp-block-site-logo a:where(:not(.wp-element-button))){color: var(--wp--preset--color--ink);}
+:root :where(.wp-block-navigation){font-family: var(--wp--preset--font-family--inter);font-size: var(--wp--preset--font-size--ui);font-weight: 500;letter-spacing: -0.006em;}
+:root :where(.wp-block-navigation a:where(:not(.wp-element-button))){color: var(--wp--preset--color--ink);text-decoration: none;}
+:root :where(.wp-block-navigation a:where(:not(.wp-element-button)):hover){color: var(--wp--preset--color--primary);text-decoration: none;}
+:root :where(.wp-block-navigation-link){color: var(--wp--preset--color--ink);text-decoration: none;}
+:root :where(.wp-block-navigation-link:hover){color: var(--wp--preset--color--primary);}
+:root :where(.wp-block-navigation-link:focus-visible){color: var(--wp--preset--color--primary);outline-color: var(--wp--preset--color--primary);outline-offset: 3px;outline-style: solid;outline-width: 2px;}
+:root :where(.wp-block-navigation .current-menu-item){color: var(--wp--preset--color--ink);font-weight: 600;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<style id="core-block-supports-inline-css">
+.wp-container-core-navigation-is-layout-a904f976{justify-content:flex-end;}.wp-container-core-buttons-is-layout-89c98654{flex-wrap:nowrap;}.wp-container-core-group-is-layout-50740f72{flex-wrap:nowrap;align-items:center;}.wp-container-core-group-is-layout-09fc3a20{flex-wrap:nowrap;justify-content:space-between;align-items:center;}.wp-container-core-group-is-layout-89c98654{flex-wrap:nowrap;}.wp-container-core-columns-is-layout-89c98654{flex-wrap:nowrap;}.wp-container-core-group-is-layout-d790ac7e{justify-content:space-between;align-items:center;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+<style id="wp-block-template-skip-link-inline-css">
+/*! This file is auto-generated */
+.skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
+/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
+</style>
+<link rel='stylesheet' id='jongo-style-css' href='https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/style.css?ver=0.1.0' media='all' />
+<link rel="https://api.w.org/" href="https://ashwin-upadhyay-git.github.io/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://ashwin-upadhyay-git.github.io/wp-json/wp/v2/pages/6" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://ashwin-upadhyay-git.github.io/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel="canonical" href="https://ashwin-upadhyay-git.github.io/" />
+<link rel='shortlink' href='https://ashwin-upadhyay-git.github.io/' />
+<script>(() => {
+	if (window.parent === window) return;
+	let hostOrigin;
+	let apple;
+	let navigationId;
+	const reportAdminBar = () => {
+		if (!hostOrigin) return;
+		window.parent.postMessage({ type: 'studio:preview:admin-bar-state', visible: (() => {
+	if (document.contentType && document.contentType !== 'text/html') return null;
+	const bar = document.getElementById('wpadminbar');
+	if (!bar) return false;
+	if (bar.checkVisibility) return bar.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true });
+	const style = getComputedStyle(bar);
+	return bar.getClientRects().length > 0 && style.visibility === 'visible' && style.opacity !== '0';
+})(), url: location.href, title: document.title, navigationId }, hostOrigin);
+	};
+	window.addEventListener('pagehide', () => {
+		if (hostOrigin) window.parent.postMessage({ type: 'studio:preview:navigating', navigationId }, hostOrigin);
+	});
+	window.addEventListener('pageshow', reportAdminBar);
+	window.addEventListener('hashchange', reportAdminBar);
+	window.addEventListener('popstate', reportAdminBar);
+	window.addEventListener('message', (event) => {
+		if (event.source !== window.parent) return;
+		if (event.data?.type === 'studio:preview:read-admin-bar') {
+			if (event.origin === hostOrigin) reportAdminBar();
+			return;
+		}
+		if (event.data?.type === 'studio:preview:login') {
+			if (!hostOrigin || event.origin !== hostOrigin || location.pathname.split('/').some((part) => ['wp-admin', 'wp-login.php', 'wp-signup.php', 'wp-activate.php'].includes(part))) return;
+			const login = new URL('/studio-auto-login', location.href);
+			login.searchParams.set('redirect_to', location.href);
+			location.assign(login.toString());
+			return;
+		}
+		if (event.data?.type !== 'studio:preview-shortcuts:init') return;
+		if ((!event.origin.startsWith('http://') && !event.origin.startsWith('https://')) || typeof event.data.apple !== 'boolean') return;
+		hostOrigin = event.origin;
+		apple = event.data.apple;
+		navigationId = event.data.navigationId;
+		reportAdminBar();
+	});
+	document.addEventListener('keydown', (event) => {
+		if (!hostOrigin || location.pathname.split('/').includes('wp-admin')) return;
+		const primary = apple ? event.metaKey && !event.ctrlKey : event.ctrlKey && !event.metaKey;
+		if (!primary || event.altKey || event.shiftKey || event.repeat || event.isComposing || event.getModifierState('AltGraph')) return;
+		if (event.code !== 'KeyK') return;
+		event.preventDefault();
+		event.stopPropagation();
+		window.parent.postMessage({ type: 'studio:preview-shortcuts:command-palette' }, hostOrigin);
+	}, true);
+	const openLinkInTab = (event) => {
+		if (!hostOrigin || !event.isTrusted || event.defaultPrevented || event.altKey || event.shiftKey) return;
+		const primary = apple ? event.metaKey && !event.ctrlKey : event.ctrlKey && !event.metaKey;
+		if (!(event.type === 'click' ? event.button === 0 && primary : event.button === 1)) return;
+		const link = event.composedPath().find((element) => element instanceof HTMLAnchorElement);
+		if (!link || !link.hasAttribute('href') || link.hasAttribute('download') || !URL.canParse(link.href)) return;
+		const url = new URL(link.href);
+		if (url.origin !== location.origin || !['http:', 'https:'].includes(url.protocol)) return;
+		event.preventDefault();
+		window.parent.postMessage({ type: 'studio:preview:open-link', url: url.href, navigationId }, hostOrigin);
+	};
+	document.addEventListener('click', openLinkInTab);
+	document.addEventListener('auxclick', openLinkInTab);
+})();</script><script id="wp-importmap" type="importmap">
+{"imports":{"@wordpress/interactivity":"https://ashwin-upadhyay-git.github.io/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=0c838873c424e941c437"}}
+</script>
+<link rel="modulepreload" href="https://ashwin-upadhyay-git.github.io/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=0c838873c424e941c437" id="@wordpress/interactivity-js-modulepreload" fetchpriority="low">
+<style class="wp-fonts-local">
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600 700;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/plus-jakarta-sans/plus-jakarta-sans-600-700-cyrillic-ext.woff2') format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600 700;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/plus-jakarta-sans/plus-jakarta-sans-600-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600 700;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/plus-jakarta-sans/plus-jakarta-sans-600-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600 700;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/plus-jakarta-sans/plus-jakarta-sans-600-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/inter/inter-400-600-cyrillic-ext.woff2') format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/inter/inter-400-600-cyrillic.woff2') format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/inter/inter-400-600-greek-ext.woff2') format('woff2');unicode-range:U+1F00-1FFF;}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/inter/inter-400-600-greek.woff2') format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/inter/inter-400-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/inter/inter-400-600-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:fallback;src:url('https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/fonts/inter/inter-400-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+</style>
+<link rel="icon" href="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-scaled.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-scaled.png" />
+<meta name="msapplication-TileImage" content="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-scaled.png" />
+</head>
+
+<body class="home wp-singular page-template page-template-page-no-title page page-id-6 wp-custom-logo wp-embed-responsive wp-theme-jongo">
+
+<a class="skip-link screen-reader-text" id="wp-skip-link" href="#wp--skip-link--target">Skip to content</a><div class="wp-site-blocks"><header class="wp-block-template-part">
+<div class="wp-block-group alignfull jongo-header has-background-background-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-group alignwide jongo-header__inner is-content-justification-space-between is-nowrap is-layout-flex wp-container-core-group-is-layout-09fc3a20 wp-block-group-is-layout-flex"><div class="wp-block-site-logo"><a href="https://ashwin-upadhyay-git.github.io/" class="custom-logo-link" rel="home" aria-current="page"><img width="118" height="66" src="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-scaled.png" class="custom-logo" alt="JONGO" decoding="async" srcset="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-scaled.png 2560w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-300x169.png 300w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-1024x576.png 1024w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-768x432.png 768w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-1536x864.png 1536w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-2048x1152.png 2048w" sizes="(max-width: 118px) 100vw, 118px" /></a></div>
+
+
+<div class="wp-block-group jongo-header__nav is-nowrap is-layout-flex wp-container-core-group-is-layout-50740f72 wp-block-group-is-layout-flex"><nav class="is-responsive items-justified-right jongo-nav wp-block-navigation is-content-justification-right is-layout-flex wp-container-core-navigation-is-layout-a904f976 wp-block-navigation-is-layout-flex" 
+		 data-wp-interactive="core/navigation" data-wp-context='{"overlayOpenedBy":{"click":false,"hover":false,"focus":false},"type":"overlay","roleAttribute":"","ariaLabel":"Menu"}'><button aria-haspopup="dialog" aria-label="Open menu" class="wp-block-navigation__responsive-container-open" 
+				data-wp-on--click="actions.openMenuOnClick"
+				data-wp-on--keydown="actions.handleMenuKeydown"
+			><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 5v1.5h14V5H5z"></path><path d="M5 12.8h14v-1.5H5v1.5z"></path><path d="M5 19h14v-1.5H5V19z"></path></svg></button>
+				<div class="wp-block-navigation__responsive-container"  id="modal-1" 
+				data-wp-class--has-modal-open="state.isMenuOpen"
+				data-wp-class--is-menu-open="state.isMenuOpen"
+				data-wp-watch="callbacks.initMenu"
+				data-wp-on--keydown="actions.handleMenuKeydown"
+				data-wp-on--focusout="actions.handleMenuFocusout"
+				tabindex="-1"
+			>
+					<div class="wp-block-navigation__responsive-close" tabindex="-1">
+						<div class="wp-block-navigation__responsive-dialog" 
+				data-wp-bind--aria-modal="state.ariaModal"
+				data-wp-bind--aria-label="state.ariaLabel"
+				data-wp-bind--role="state.roleAttribute"
+			>
+							<button aria-label="Close menu" class="wp-block-navigation__responsive-container-close" 
+				data-wp-on--click="actions.closeMenuOnClick"
+			><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"></path></svg></button>
+							<div class="wp-block-navigation__responsive-container-content" 
+				data-wp-watch="callbacks.focusFirstElement"
+			 id="modal-1-content">
+								<ul class="wp-block-navigation__container is-responsive items-justified-right jongo-nav wp-block-navigation"><li class="wp-block-navigation-item current-menu-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="https://ashwin-upadhyay-git.github.io/" aria-current="page"><span class="wp-block-navigation-item__label">Home</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="https://ashwin-upadhyay-git.github.io/services/"><span class="wp-block-navigation-item__label">Services</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="https://ashwin-upadhyay-git.github.io/about/"><span class="wp-block-navigation-item__label">About</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="https://ashwin-upadhyay-git.github.io/contact/"><span class="wp-block-navigation-item__label">Contact</span></a></li></ul>
+								
+							</div>
+						</div>
+					</div>
+				</div></nav>
+
+
+<div class="wp-block-buttons jongo-header__actions is-nowrap is-layout-flex wp-container-core-buttons-is-layout-89c98654 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button jongo-theme-toggle"><button type="button" class="wp-block-button__link wp-element-button">Switch colour theme</button></div>
+
+
+
+<div class="wp-block-button jongo-header__cta"><a class="wp-block-button__link wp-element-button" href="/contact/">Let&#8217;s Talk</a></div>
+</div>
+</div>
+</div>
+</div>
+
+</header>
+
+
+<main id="wp--skip-link--target" class="wp-block-group is-flush is-layout-flow wp-block-group-is-layout-flow">
+	<div class="entry-content wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained"><!-- section:hero -->
+
+<div class="wp-block-group alignfull jongo-hero jongo-band has-background-background-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-columns alignwide are-vertically-aligned-center jongo-hero__grid is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-vertically-aligned-center jongo-hero__copy is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:60%">
+<div class="wp-block-group jongo-eyebrow is-nowrap is-layout-flex wp-container-core-group-is-layout-50740f72 wp-block-group-is-layout-flex">
+<p class="jongo-eyebrow__text has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em;text-transform:uppercase">Web · Mobile · AI · Agents</p>
+</div>
+
+
+
+<h1 class="wp-block-heading">Building Digital Experiences. Engineering What’s&nbsp;Next.</h1>
+
+
+
+<p class="jongo-hero__lead has-muted-color has-text-color has-lead-font-size wp-block-paragraph">We design and engineer bespoke web applications, native mobile software and applied AI solutions engineered for speed, scale and elegance.</p>
+
+
+
+<div class="wp-block-buttons jongo-hero__actions is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact/">Let’s Talk</a></div>
+
+
+
+<div class="wp-block-button is-style-secondary"><a class="wp-block-button__link wp-element-button" href="/services/">Explore Our Services</a></div>
+</div>
+</div>
+
+
+
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:40%">
+<div class="wp-block-group jongo-stack is-style-panel is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group jongo-stack__head is-content-justification-space-between is-nowrap is-layout-flex wp-container-core-group-is-layout-09fc3a20 wp-block-group-is-layout-flex">
+<p class="has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em;text-transform:uppercase">Capability stack</p>
+
+
+
+<div class="wp-block-group jongo-stack__dots is-nowrap is-layout-flex wp-container-core-group-is-layout-89c98654 wp-block-group-is-layout-flex">
+<p class="has-primary-background-color has-background wp-block-paragraph" style="padding-top:0;padding-bottom:0"></p>
+
+
+
+<p class="has-orange-background-color has-background wp-block-paragraph" style="padding-top:0;padding-bottom:0"></p>
+
+
+
+<p class="has-amber-background-color has-background wp-block-paragraph" style="padding-top:0;padding-bottom:0"></p>
+
+
+
+<p class="has-green-background-color has-background wp-block-paragraph" style="padding-top:0;padding-bottom:0"></p>
+</div>
+</div>
+
+
+
+<div class="wp-block-group jongo-stack__row jongo-stack__row--web is-nowrap is-layout-flex wp-container-core-group-is-layout-50740f72 wp-block-group-is-layout-flex">
+<p class="jongo-stack__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">01</p>
+
+
+
+<p class="jongo-stack__name has-ink-color has-text-color has-ui-font-size wp-block-paragraph">Web Development</p>
+
+
+
+<p class="jongo-stack__meta has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.08em;text-transform:uppercase">Websites &amp; platforms</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-stack__row jongo-stack__row--mobile is-nowrap is-layout-flex wp-container-core-group-is-layout-50740f72 wp-block-group-is-layout-flex">
+<p class="jongo-stack__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">02</p>
+
+
+
+<p class="jongo-stack__name has-ink-color has-text-color has-ui-font-size wp-block-paragraph">Mobile Applications</p>
+
+
+
+<p class="jongo-stack__meta has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.08em;text-transform:uppercase">iOS &amp; Android</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-stack__row jongo-stack__row--ai is-nowrap is-layout-flex wp-container-core-group-is-layout-50740f72 wp-block-group-is-layout-flex">
+<p class="jongo-stack__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">03</p>
+
+
+
+<p class="jongo-stack__name has-ink-color has-text-color has-ui-font-size wp-block-paragraph">AI Solutions</p>
+
+
+
+<p class="jongo-stack__meta has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.08em;text-transform:uppercase">Applied AI</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-stack__row jongo-stack__row--agents is-nowrap is-layout-flex wp-container-core-group-is-layout-50740f72 wp-block-group-is-layout-flex">
+<p class="jongo-stack__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">04</p>
+
+
+
+<p class="jongo-stack__name has-ink-color has-text-color has-ui-font-size wp-block-paragraph">AI Agents</p>
+
+
+
+<p class="jongo-stack__meta has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.08em;text-transform:uppercase">Autonomous workflows</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<hr class="wp-block-separator alignfull has-alpha-channel-opacity spectrum-rule"/>
+
+
+<!-- section:intro -->
+
+<div class="wp-block-group alignfull jongo-band has-surface-background-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-columns alignwide jongo-rail is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:24%">
+<p class="jongo-rail__label has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em;text-transform:uppercase">01 — Who we are</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:76%">
+<h2 class="wp-block-heading jongo-section-head">Technical precision, creative vision and software that elevates your brand.</h2>
+
+
+
+<p class="jongo-section-head__note has-muted-color has-text-color has-lead-font-size wp-block-paragraph">JONGO is a technology company that designs, engineers and ships bespoke digital products for businesses. We work across the web, mobile and applied AI, bringing strategy, interface design and software engineering together in one team.</p>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="has-muted-color has-text-color wp-block-paragraph">Every engagement starts with your business goals, user requirements and technical constraints, not the technology. We take the time to understand your users, your operations and the constraints you work within, then choose the cleanest approach that solves it well.</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="has-muted-color has-text-color wp-block-paragraph">The result is software that feels considered from the first screen to the last release: fast, accessible, secure and built for scale, with clean code and design systems that make it easy to maintain.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- section:services -->
+
+<div class="wp-block-group alignfull jongo-band has-background-background-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-columns alignwide jongo-rail is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:24%">
+<p class="jongo-rail__label has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em;text-transform:uppercase">02 — What we do</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:76%">
+<h2 class="wp-block-heading jongo-section-head">Tailored digital engineering, built with clean code.</h2>
+
+
+
+<p class="jongo-section-head__note has-muted-color has-text-color wp-block-paragraph">From a first website to an autonomous agent, we build bespoke solutions with clean code and cutting-edge design systems — and take responsibility for the details that decide whether a product is genuinely useful.</p>
+</div>
+</div>
+
+
+
+<div class="wp-block-group alignwide jongo-services-list is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group jongo-service is-layout-flow wp-block-group-is-layout-flow" style="padding-top:var(--wp--preset--spacing--lg);padding-bottom:var(--wp--preset--spacing--lg)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:6%">
+<p class="jongo-service__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">01</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:32%">
+<h3 class="wp-block-heading jongo-service__title jongo-service__title--web">Web Development</h3>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:36%">
+<p class="jongo-service__desc has-muted-color has-text-color wp-block-paragraph">High-performance web applications, responsive SaaS platforms and enterprise solutions built for lightning speed and security.</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:26%">
+<p class="jongo-service__link wp-block-paragraph"><a href="/services/#web-development">Explore web development</a></p>
+</div>
+</div>
+</div>
+
+
+
+<div class="wp-block-group jongo-service is-layout-flow wp-block-group-is-layout-flow" style="padding-top:var(--wp--preset--spacing--lg);padding-bottom:var(--wp--preset--spacing--lg)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:6%">
+<p class="jongo-service__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">02</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:32%">
+<h3 class="wp-block-heading jongo-service__title jongo-service__title--mobile">Mobile Application Development</h3>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:36%">
+<p class="jongo-service__desc has-muted-color has-text-color wp-block-paragraph">Native Android and iOS applications with fluid interfaces, offline capabilities and high-performance backend sync.</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:26%">
+<p class="jongo-service__link wp-block-paragraph"><a href="/services/#mobile-applications">Explore mobile development</a></p>
+</div>
+</div>
+</div>
+
+
+
+<div class="wp-block-group jongo-service is-layout-flow wp-block-group-is-layout-flow" style="padding-top:var(--wp--preset--spacing--lg);padding-bottom:var(--wp--preset--spacing--lg)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:6%">
+<p class="jongo-service__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">03</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:32%">
+<h3 class="wp-block-heading jongo-service__title jongo-service__title--ai">AI Solutions</h3>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:36%">
+<p class="jongo-service__desc has-muted-color has-text-color wp-block-paragraph">Applied AI and machine learning built around practical business problems, integrated into the tools your team already uses.</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:26%">
+<p class="jongo-service__link wp-block-paragraph"><a href="/services/#ai-solutions">Explore AI solutions</a></p>
+</div>
+</div>
+</div>
+
+
+
+<div class="wp-block-group jongo-service is-layout-flow wp-block-group-is-layout-flow" style="padding-top:var(--wp--preset--spacing--lg);padding-bottom:var(--wp--preset--spacing--lg)">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:6%">
+<p class="jongo-service__num has-muted-color has-text-color has-numeral-font-size wp-block-paragraph">04</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:32%">
+<h3 class="wp-block-heading jongo-service__title jongo-service__title--agents">AI Agent Development</h3>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:36%">
+<p class="jongo-service__desc has-muted-color has-text-color wp-block-paragraph">Intelligent agents that automate multi-step workflows, connect to your systems and keep people in control where it matters.</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:26%">
+<p class="jongo-service__link wp-block-paragraph"><a href="/services/#ai-agents">Explore AI agents</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- section:why -->
+
+<div class="wp-block-group alignfull jongo-band has-surface-background-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-columns alignwide are-vertically-aligned-top jongo-why__grid is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:34%">
+<div class="wp-block-group jongo-why__intro is-layout-flow wp-block-group-is-layout-flow">
+<p class="jongo-rail__label has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em;text-transform:uppercase">03 — Why JONGO</p>
+
+
+
+<h2 class="wp-block-heading jongo-section-head">Why teams choose JONGO.</h2>
+
+
+
+<p class="jongo-section-head__note has-muted-color has-text-color wp-block-paragraph">We blend technical precision with creative vision to deliver software that elevates your brand.</p>
+</div>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66%">
+<div class="wp-block-group jongo-principles is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group jongo-principle jongo-principle--1 is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Rapid sprint delivery</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">Agile engineering workflows with predictable roadmaps, frequent demos and rapid time-to-market.</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-principle jongo-principle--2 is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Enterprise architecture</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">Built for resilience and scale. Clean code practices, robust API contracts and strict security compliance.</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-principle jongo-principle--3 is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Obsessive craftsmanship</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">From subtle micro-interactions to pixel-perfect user interfaces, every pixel and every API is polished for maximum impact.</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-principle jongo-principle--4 is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Direct collaboration</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">No account managers relaying messages. Collaborate directly with senior engineers and product designers.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- section:approach -->
+
+<div class="wp-block-group alignfull jongo-band has-background-background-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-columns alignwide jongo-rail is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:24%">
+<p class="jongo-rail__label has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em;text-transform:uppercase">04 — How we work</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:76%">
+<h2 class="wp-block-heading jongo-section-head">Our proven methodology, from first conversation to launch.</h2>
+
+
+
+<p class="jongo-section-head__note has-muted-color has-text-color wp-block-paragraph">A structured, transparent journey from initial concept to launch-ready product.</p>
+</div>
+</div>
+
+
+
+<div class="wp-block-group alignwide jongo-steps is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group jongo-step jongo-step--1 is-layout-flow wp-block-group-is-layout-flow">
+<p class="jongo-step__num has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em">01</p>
+
+
+
+<h3 class="wp-block-heading">Understand</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">Discovery and technical blueprint. We analyse your business goals, user requirements and technical constraints to construct a comprehensive project roadmap.</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-step jongo-step--2 is-layout-flow wp-block-group-is-layout-flow">
+<p class="jongo-step__num has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em">02</p>
+
+
+
+<h3 class="wp-block-heading">Plan</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">UI/UX and prototype architecture. We craft wireframes, visual design systems and interactive clickable prototypes to validate the product flow.</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-step jongo-step--3 is-layout-flow wp-block-group-is-layout-flow">
+<p class="jongo-step__num has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em">03</p>
+
+
+
+<h3 class="wp-block-heading">Build</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">Agile engineering and testing. We write modular, clean code in structured sprints with continuous integration, automated testing and security audits.</p>
+</div>
+
+
+
+<div class="wp-block-group jongo-step jongo-step--4 is-layout-flow wp-block-group-is-layout-flow">
+<p class="jongo-step__num has-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em">04</p>
+
+
+
+<h3 class="wp-block-heading">Refine</h3>
+
+
+
+<p class="has-muted-color has-text-color wp-block-paragraph">Deployment and ongoing growth. A flawless launch on cloud infrastructure, store publishing, performance monitoring and dedicated maintenance support.</p>
+</div>
+</div>
+</div>
+
+
+<!-- section:cta -->
+
+<div class="wp-block-group alignfull jongo-cta jongo-band has-deep-background-color has-on-deep-color has-text-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-columns alignwide are-vertically-aligned-center jongo-cta__grid is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:58%">
+<p class="jongo-rail__label has-on-deep-muted-color has-text-color has-label-font-size wp-block-paragraph" style="letter-spacing:0.12em;text-transform:uppercase">05 — Start a project</p>
+
+
+
+<h2 class="wp-block-heading has-on-deep-color has-text-color">Ready to build something amazing?</h2>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:42%">
+<p class="jongo-cta__lead has-on-deep-muted-color has-text-color has-lead-font-size wp-block-paragraph">Let’s collaborate to bring your web, mobile or AI product vision to reality. Tell us what you are working on and we’ll reply within 24 hours.</p>
+
+
+
+<div class="wp-block-buttons jongo-cta__actions is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button is-style-on-deep"><a class="wp-block-button__link wp-element-button" href="/contact/">Start Your Project</a></div>
+</div>
+
+
+
+<p class="jongo-cta__email has-on-deep-muted-color has-text-color has-ui-font-size wp-block-paragraph">Or email <a href="mailto:jongo.team@gmail.com">jongo.team@gmail.com</a></p>
+</div>
+</div>
+</div>
+
+
+</div>
+</main>
+
+
+<footer class="wp-block-template-part">
+<div class="wp-block-group alignfull jongo-footer has-deep-background-color has-on-deep-color has-text-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="padding-top:var(--wp--preset--spacing--xxxl);padding-bottom:var(--wp--preset--spacing--xl)">
+<div class="wp-block-columns alignwide jongo-footer__top is-layout-flex wp-container-core-columns-is-layout-89c98654 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:34%"><div class="wp-block-site-logo"><a href="https://ashwin-upadhyay-git.github.io/" class="custom-logo-link" rel="home" aria-current="page"><img width="108" height="60" src="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-scaled.png" class="custom-logo" alt="JONGO" decoding="async" srcset="https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-scaled.png 2560w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-300x169.png 300w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-1024x576.png 1024w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-768x432.png 768w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-1536x864.png 1536w, https://ashwin-upadhyay-git.github.io/wp-content/uploads/2026/12/logo-2048x1152.png 2048w" sizes="(max-width: 108px) 100vw, 108px" /></a></div>
+
+
+<p class="jongo-footer__brand has-on-deep-muted-color has-text-color has-ui-font-size wp-block-paragraph">Engineered for digital excellence.</p>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:20%">
+<p class="jongo-footer__heading has-on-deep-muted-color has-text-color wp-block-paragraph">Navigate</p>
+
+
+
+<ul class="wp-block-list jongo-footer__links has-on-deep-color has-text-color has-ui-font-size">
+<li><a href="/">Home</a></li>
+
+
+
+<li><a href="/services/">Services</a></li>
+
+
+
+<li><a href="/about/">About</a></li>
+
+
+
+<li><a href="/contact/">Contact</a></li>
+</ul>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:24%">
+<p class="jongo-footer__heading has-on-deep-muted-color has-text-color wp-block-paragraph">Services</p>
+
+
+
+<ul class="wp-block-list jongo-footer__links has-on-deep-color has-text-color has-ui-font-size">
+<li><a href="/services/#web-development">Web Development</a></li>
+
+
+
+<li><a href="/services/#mobile-applications">Mobile Applications</a></li>
+
+
+
+<li><a href="/services/#ai-solutions">AI Solutions</a></li>
+
+
+
+<li><a href="/services/#ai-agents">AI Agents</a></li>
+</ul>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:22%">
+<p class="jongo-footer__heading has-on-deep-muted-color has-text-color wp-block-paragraph">Contact</p>
+
+
+
+<ul class="wp-block-list jongo-footer__links has-on-deep-color has-text-color has-ui-font-size">
+<li><a href="mailto:jongo.team@gmail.com">jongo.team@gmail.com</a></li>
+
+
+
+<li><a href="mailto:hello@jongo.co">hello@jongo.co</a></li>
+
+
+
+<li><a href="/contact/">Start a conversation</a></li>
+</ul>
+</div>
+</div>
+
+
+
+<div class="wp-block-group alignwide jongo-footer__bottom is-content-justification-space-between is-layout-flex wp-container-core-group-is-layout-d790ac7e wp-block-group-is-layout-flex">
+<p class="has-on-deep-muted-color has-text-color has-label-font-size wp-block-paragraph">© 2026 JONGO. All rights reserved.</p>
+
+
+
+<p class="has-on-deep-muted-color has-text-color has-label-font-size wp-block-paragraph">Web · Mobile · AI · Agents</p>
+</div>
+</div>
+
+</footer>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/jongo/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/navigation/view-js-module" src="https://ashwin-upadhyay-git.github.io/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7" type="module"></script>
+<script data-wp-strategy="defer" defer id="jongo-theme-js" src="https://ashwin-upadhyay-git.github.io/wp-content/themes/jongo/assets/js/theme.js?ver=0.1.0"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://ashwin-upadhyay-git.github.io/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://ashwin-upadhyay-git.github.io/wp-includes/js/wp-emoji-loader.min.js
+</script>
+</body>
+</html>
