@@ -60,6 +60,7 @@ html[data-theme="light"] {
 	--jongo-grid-line: rgba(32, 33, 36, 0.075);
 	--jongo-header-bg: #f4f2ed;
 	--jongo-shadow: 0 18px 40px -24px rgba(32, 33, 36, 0.28);
+	--jongo-logo-shadow: rgba(32, 33, 36, 0.18);
 	--jongo-spectrum: linear-gradient(90deg, #ff5a5f 0%, #ff8a00 22%, #fdb300 40%, #00c8f0 68%, #2ed795 100%);
 	--jongo-icon-sun: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E");
 	--jongo-icon-moon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'/%3E%3C/svg%3E");
@@ -85,6 +86,7 @@ html[data-theme="dark"] {
 	--jongo-grid-line: rgba(240, 241, 242, 0.06);
 	--jongo-header-bg: #111315;
 	--jongo-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.65);
+	--jongo-logo-shadow: rgba(0, 0, 0, 0.55);
 	color-scheme: dark;
 }
 
@@ -500,13 +502,19 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-stack__row {
-	display: flex;
+	display: grid;
+	grid-template-columns: 18px 22px minmax(0, 1fr);
 	align-items: center;
-	gap: 14px;
+	column-gap: 14px;
+	row-gap: 0;
 	padding: 17px 22px;
 	margin: 0;
 	border-bottom: 1px solid var(--wp--preset--color--line);
 	transition: background-color 0.18s ease;
+}
+
+.jongo-stack .jongo-stack__row.is-layout-flex {
+	display: grid;
 }
 
 .jongo-stack__row:last-child {
@@ -523,7 +531,8 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 
 .jongo-stack__row::before {
 	content: "";
-	flex: none;
+	grid-column: 1;
+	grid-row: 1;
 	width: 18px;
 	height: 3px;
 	border-radius: 2px;
@@ -547,22 +556,433 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-stack__num {
-	flex: none;
+	grid-column: 2;
+	grid-row: 1;
 	width: 22px;
 	font-variant-numeric: tabular-nums;
 }
 
 .jongo-stack__name {
-	flex: 1 1 auto;
+	grid-column: 3;
+	grid-row: 1;
+	min-width: 0;
 	font-weight: 600;
 	letter-spacing: -0.012em;
 }
 
-.jongo-stack__meta {
+.jongo-stack__desc {
+	grid-column: 2 / -1;
+	grid-row: 2;
+}
+
+/* === hero showcase: logo, labels and capability-stack extension === */
+.jongo-hero__visual {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+}
+
+.jongo-showcase {
+	width: 100%;
+	max-width: 440px;
+	background: var(--wp--preset--color--card);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: 14px;
+	box-shadow: var(--jongo-shadow);
+	overflow: hidden;
+}
+
+.wp-block-group.jongo-showcase > * {
+	margin-block-start: 0;
+}
+
+.jongo-showcase__top {
+	padding: 26px 24px 24px;
+}
+
+.jongo-showcase__logo {
+	margin: 0;
+}
+
+.jongo-showcase__logo img {
+	display: block;
+	width: 100%;
+	max-width: 240px;
+	height: auto;
+	filter: drop-shadow(0 14px 24px var(--jongo-logo-shadow));
+}
+
+.jongo-showcase__top > * {
+	margin-block-start: 0;
+}
+
+.jongo-showcase .jongo-showcase__labels {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 12px 20px;
+	margin-top: 24px;
+}
+
+.jongo-showcase__labels p {
+	margin: 0;
+}
+
+.jongo-showcase__label {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	color: var(--wp--preset--color--ink);
+	font-family: var(--wp--preset--font-family--plus-jakarta-sans);
+	font-size: 15px;
+	font-weight: 600;
+	letter-spacing: 0.07em;
+	line-height: 1.2;
+	text-transform: uppercase;
+}
+
+.jongo-showcase__label::before {
+	content: "";
+	width: 16px;
+	height: 3px;
+	border-radius: 2px;
+	background: var(--stripe);
+}
+
+.jongo-showcase__label--web {
+	--stripe: var(--wp--preset--color--cyan);
+}
+
+.jongo-showcase__label--mobile {
+	--stripe: var(--wp--preset--color--orange);
+}
+
+.jongo-showcase__label--ai {
+	--stripe: var(--wp--preset--color--amber);
+}
+
+.jongo-showcase__label--agents {
+	--stripe: var(--wp--preset--color--green);
+}
+
+.jongo-showcase__controls {
+	margin: 0 24px;
+	border-top: 1px solid var(--wp--preset--color--line);
+}
+
+.jongo-showcase__controls .wp-block-buttons {
+	display: block;
+	margin: 0;
+}
+
+.jongo-showcase__controls .wp-block-button {
+	width: 100%;
+	margin: 0;
+}
+
+.wp-site-blocks .jongo-showcase__trigger .wp-element-button {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px;
+	width: 100%;
+	margin: 0;
+	padding: 16px 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	color: var(--wp--preset--color--ink);
+	font-family: var(--wp--preset--font-family--inter);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	line-height: 1.2;
+	text-align: left;
+	text-transform: uppercase;
+	transition: color 0.22s ease;
+}
+
+.wp-site-blocks .jongo-showcase__trigger .wp-element-button:hover {
+	background: transparent;
+	color: var(--wp--preset--color--primary);
+	transform: none;
+}
+
+.jongo-showcase__trigger .wp-element-button::after {
+	content: "";
 	flex: none;
-	margin-left: auto;
-	text-align: right;
-	letter-spacing: 0.08em;
+	width: 7px;
+	height: 7px;
+	border-right: 1.5px solid currentColor;
+	border-bottom: 1.5px solid currentColor;
+	transform: translateY(-2px) rotate(45deg);
+	transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.jongo-showcase.is-open .jongo-showcase__trigger .wp-element-button::after {
+	transform: translateY(2px) rotate(225deg);
+}
+
+.jongo-showcase__panel {
+	display: grid;
+	grid-template-rows: 1fr;
+	transition: grid-template-rows 0.38s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.jongo-showcase__panel > .jongo-stack {
+	min-height: 0;
+	overflow: hidden;
+}
+
+.jongo-showcase__panel .jongo-stack__row {
+	padding: 15px 24px;
+}
+
+.jongo-showcase__panel .jongo-stack__row:first-child {
+	border-top: 1px solid var(--wp--preset--color--line);
+}
+
+html.jongo-js .jongo-showcase__panel {
+	grid-template-rows: 0fr;
+}
+
+html.jongo-js .jongo-showcase.is-open .jongo-showcase__panel {
+	grid-template-rows: 1fr;
+}
+
+html:not(.jongo-js) .jongo-showcase__controls {
+	display: none;
+}
+
+/* === homepage load sequence === */
+html.jongo-anim .jongo-hero__title {
+	visibility: hidden;
+}
+
+html.jongo-anim .jongo-hero__title.jongo-type-ready {
+	visibility: visible;
+}
+
+html.jongo-anim .jongo-showcase {
+	opacity: 0;
+	transform: translateX(34px) scale(0.98);
+	filter: blur(7px);
+}
+
+html.jongo-anim .jongo-showcase__label,
+html.jongo-anim .jongo-showcase__controls {
+	opacity: 0;
+}
+
+html.jongo-anim .jongo-hero--play .jongo-showcase {
+	opacity: 1;
+	transform: none;
+	filter: none;
+	animation: jongo-showcase-emerge 0.72s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+html.jongo-anim .jongo-hero--play .jongo-showcase__label,
+html.jongo-anim .jongo-hero--play .jongo-showcase__controls {
+	opacity: 1;
+	transform: none;
+	filter: none;
+	animation: jongo-label-emerge 0.52s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+html.jongo-anim .jongo-hero--play .jongo-showcase__label--web {
+	animation-delay: 0.5s;
+}
+
+html.jongo-anim .jongo-hero--play .jongo-showcase__label--mobile {
+	animation-delay: 0.65s;
+}
+
+html.jongo-anim .jongo-hero--play .jongo-showcase__label--ai {
+	animation-delay: 0.8s;
+}
+
+html.jongo-anim .jongo-hero--play .jongo-showcase__label--agents {
+	animation-delay: 0.95s;
+}
+
+html.jongo-anim .jongo-hero--play .jongo-showcase__controls {
+	animation: jongo-label-emerge 0.48s cubic-bezier(0.2, 0.7, 0.2, 1) 1.12s backwards;
+}
+
+@keyframes jongo-showcase-emerge {
+	0% {
+		opacity: 0;
+		transform: translateX(34px) scale(0.98);
+		filter: blur(7px);
+	}
+
+	60% {
+		filter: blur(2px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateX(0) scale(1);
+		filter: blur(0);
+	}
+}
+
+@keyframes jongo-label-emerge {
+	0% {
+		opacity: 0;
+		transform: translateY(12px);
+		filter: blur(5px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+		filter: blur(0);
+	}
+}
+
+.jongo-type {
+	position: relative;
+}
+
+.jongo-type__char {
+	opacity: 0;
+	transition: opacity 0.09s linear;
+}
+
+.jongo-type__char.is-visible {
+	opacity: 1;
+}
+
+.jongo-type__caret {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 2px;
+	border-radius: 1px;
+	background: var(--wp--preset--color--ink);
+	opacity: 0;
+	pointer-events: none;
+}
+
+.jongo-type-ready .jongo-type__caret {
+	opacity: 1;
+	animation: jongo-caret 0.9s steps(1) infinite;
+}
+
+.jongo-type-ready.is-typed .jongo-type__caret {
+	animation: none;
+	opacity: 0;
+	transition: opacity 0.18s ease;
+}
+
+@keyframes jongo-caret {
+	0%,
+	49.9% {
+		opacity: 1;
+	}
+
+	50%,
+	100% {
+		opacity: 0;
+	}
+}
+
+/* === reveal interactions: descriptions show on hover or click === */
+html.jongo-js .jongo-reveal {
+	cursor: pointer;
+}
+
+html.jongo-js .jongo-reveal a {
+	cursor: pointer;
+}
+
+html.jongo-js .jongo-reveal__desc {
+	max-height: 0;
+	margin-top: 0;
+	opacity: 0;
+	overflow: hidden;
+	transition: max-height 0.22s ease, opacity 0.22s ease, margin-top 0.22s ease;
+}
+
+html.jongo-js .jongo-reveal.is-open .jongo-reveal__desc {
+	max-height: 260px;
+	margin-top: 10px;
+	opacity: 1;
+}
+
+html.jongo-js .jongo-reveal.is-open .jongo-reveal__desc,
+html.jongo-js .jongo-reveal:hover .jongo-reveal__desc {
+	max-height: 260px;
+	margin-top: 10px;
+	opacity: 1;
+}
+
+html.jongo-js .jongo-reveal--bare:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 4px;
+	border-radius: 4px;
+}
+
+.jongo-reveal:hover > .jongo-reveal__toggle,
+.jongo-reveal:hover .wp-block-column:last-child > .jongo-reveal__toggle {
+	border-color: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--ink);
+}
+
+.jongo-reveal:hover > .jongo-reveal__toggle .jongo-reveal__glyph,
+.jongo-reveal:hover .wp-block-column:last-child > .jongo-reveal__toggle .jongo-reveal__glyph {
+	transform: translateY(-1px) rotate(45deg);
+}
+
+@media (hover: none) {
+	html.jongo-js .jongo-reveal:hover:not(.is-open) .jongo-reveal__desc {
+		max-height: 0;
+		margin-top: 0;
+		opacity: 0;
+	}
+
+	.jongo-reveal:hover:not(.is-open) > .jongo-reveal__toggle .jongo-reveal__glyph,
+	.jongo-reveal:hover:not(.is-open) .wp-block-column:last-child > .jongo-reveal__toggle .jongo-reveal__glyph {
+		transform: translateY(-1px);
+	}
+}
+
+.jongo-reveal__toggle {
+	flex: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	padding: 0;
+	margin: 0;
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: 50%;
+	background: transparent;
+	color: var(--wp--preset--color--muted);
+	font-family: inherit;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 1;
+	cursor: pointer;
+	transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.jongo-reveal__toggle:hover,
+.jongo-reveal.is-open .jongo-reveal__toggle {
+	border-color: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--ink);
+}
+
+.jongo-reveal__glyph {
+	display: block;
+	line-height: 1;
+	transform: translateY(-1px);
+	transition: transform 0.16s ease;
+}
+
+.jongo-reveal.is-open .jongo-reveal__glyph {
+	transform: translateY(-1px) rotate(45deg);
 }
 
 /* === services === */
@@ -585,6 +1005,42 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 
 .jongo-service {
 	border-top: 1px solid var(--wp--preset--color--line);
+}
+
+.jongo-service .wp-block-column:last-child {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+@media (min-width: 783px) {
+	.jongo-service .wp-block-columns {
+		display: grid;
+		grid-template-columns: 6% minmax(0, 1fr) auto;
+		align-items: start;
+		column-gap: 24px;
+		row-gap: 0;
+	}
+
+	.jongo-service .wp-block-column:nth-child(1) {
+		grid-column: 1;
+		grid-row: 1;
+	}
+
+	.jongo-service .wp-block-column:nth-child(2) {
+		grid-column: 2;
+		grid-row: 1;
+	}
+
+	.jongo-service .wp-block-column:nth-child(3) {
+		grid-column: 2;
+		grid-row: 2;
+	}
+
+	.jongo-service .wp-block-column:nth-child(4) {
+		grid-column: 3;
+		grid-row: 1;
+	}
 }
 
 .jongo-service__num p {
@@ -667,6 +1123,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-principle {
+	position: relative;
 	padding: 28px 28px 30px;
 	border-right: 1px solid var(--wp--preset--color--line);
 	border-bottom: 1px solid var(--wp--preset--color--line);
@@ -767,6 +1224,12 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 	margin: 0 0 8px;
 }
 
+/* Narrow four-column steps run deeper than the default reveal height. */
+html.jongo-js .jongo-step.jongo-reveal.is-open .jongo-reveal__desc,
+html.jongo-js .jongo-step.jongo-reveal:hover .jongo-reveal__desc {
+	max-height: 380px;
+}
+
 /* === closing cta === */
 .jongo-cta {
 	position: relative;
@@ -799,6 +1262,27 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 	margin-top: 0;
 	margin-bottom: 26px;
 	max-width: 40ch;
+}
+
+.jongo-cta .jongo-reveal__desc {
+	padding-right: 0;
+}
+
+html.jongo-js .jongo-cta .jongo-reveal__desc {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+html.jongo-js .jongo-cta .jongo-reveal.is-open .jongo-reveal__desc,
+html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
+	margin-top: 0;
+	margin-bottom: 26px;
+}
+
+@media (hover: none) {
+	html.jongo-js .jongo-cta .jongo-reveal:hover:not(.is-open) .jongo-reveal__desc {
+		margin-bottom: 0;
+	}
 }
 
 .jongo-cta__email {
@@ -968,6 +1452,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-cap {
+	position: relative;
 	border-top: 1px solid var(--wp--preset--color--line);
 	padding: 24px 0 30px;
 }
@@ -1214,6 +1699,71 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 	scroll-margin-top: 94px;
 }
 
+/* === who we are inline details === */
+.jongo-intro__details {
+	display: grid;
+	grid-template-rows: 1fr;
+	margin-top: 28px;
+}
+
+.jongo-intro__details > * {
+	min-height: 0;
+	overflow: hidden;
+}
+
+html.jongo-js .jongo-intro__details {
+	grid-template-rows: 0fr;
+	opacity: 0;
+	margin-top: 0;
+	transition: grid-template-rows 0.38s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.26s ease, margin-top 0.38s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+html:not(.jongo-js) .jongo-intro__more {
+	display: none;
+}
+
+html.jongo-js .jongo-intro.is-open .jongo-intro__details {
+	grid-template-rows: 1fr;
+	opacity: 1;
+	margin-top: 28px;
+}
+
+.jongo-intro__details .wp-block-columns {
+	margin-block-start: 0;
+}
+
+.jongo-intro .jongo-intro__more {
+	margin-top: 20px;
+}
+
+.jongo-intro .jongo-intro__more .wp-block-button {
+	margin: 0;
+}
+
+.wp-site-blocks .jongo-intro__more .wp-element-button {
+	display: inline;
+	padding: 0 0 2px;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	color: var(--wp--preset--color--ink);
+	font-family: var(--wp--preset--font-family--inter);
+	font-size: 15px;
+	font-weight: 500;
+	line-height: 1.4;
+	text-decoration: underline;
+	text-decoration-color: var(--wp--preset--color--primary);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 4px;
+	transition: color 0.22s ease;
+}
+
+.wp-site-blocks .jongo-intro__more .wp-element-button:hover {
+	background: transparent;
+	color: var(--wp--preset--color--primary);
+	transform: none;
+}
+
 /* === responsive === */
 /* About page vision / mission columns. */
 .wp-block-columns.jongo-vm {
@@ -1293,6 +1843,14 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 		position: static;
 	}
 
+	.jongo-hero__visual {
+		align-items: flex-start;
+	}
+
+	.jongo-showcase {
+		max-width: 460px;
+	}
+
 	.jongo-principles {
 		grid-template-columns: 1fr;
 		border-left: 0;
@@ -1310,10 +1868,6 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 	.jongo-steps {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 		gap: 30px 24px;
-	}
-
-	.jongo-stack__meta {
-		display: none;
 	}
 
 	.jongo-contact-card.is-style-panel {
@@ -1346,6 +1900,27 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 
 	.jongo-service .wp-block-column:first-child {
 		display: none;
+	}
+
+	.jongo-showcase__top {
+		padding: 22px 20px 20px;
+	}
+
+	.jongo-showcase__labels {
+		gap: 10px 14px;
+		margin-top: 20px;
+	}
+
+	.jongo-showcase__label {
+		font-size: 14px;
+	}
+
+	.jongo-showcase__controls {
+		margin: 0 20px;
+	}
+
+	.jongo-showcase__panel .jongo-stack__row {
+		padding: 14px 20px;
 	}
 
 	.jongo-cta__actions .wp-block-button {
