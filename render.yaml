@@ -5,3 +5,5 @@ services:
     buildCommand: "true"
     staticPublishPath: .
     autoDeployTrigger: commit
+    domains:
+      - jongo.co
