@@ -1290,11 +1290,6 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 	margin-bottom: 0;
 }
 
-.jongo-cta__email--start {
-  margin-top: 0;
-  margin-bottom: 16px;
-}
-
 .is-style-on-deep .wp-element-button {
 	background-color: var(--wp--preset--color--on-deep);
 	color: var(--wp--preset--color--deep);
@@ -1580,11 +1575,6 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 	line-height: 1.3;
 }
 
-.jongo-contact-bottom-email {
-  margin-top: 32px;
-  margin-bottom: 0;
-}
-
 .wp-site-blocks .jongo-contact-email a:not(.wp-element-button) {
 	text-decoration: none;
 	color: var(--wp--preset--color--ink);
@@ -1795,6 +1785,28 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 /* Vertical rhythm for full-bleed tonal bands. */
 .jongo-band {
 	padding-block: var(--wp--preset--spacing--huge);
+}
+
+.wp-site-blocks .jongo-contact-strip {
+	padding-block: 12px;
+	border-bottom: 1px solid var(--wp--preset--color--line);
+}
+
+.jongo-contact-strip__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px 24px;
+}
+
+.jongo-contact-strip__label,
+.jongo-contact-strip__email {
+	margin: 0;
+}
+
+.jongo-contact-strip__email a {
+	font-weight: 600;
 }
 
 .wp-block-columns.jongo-footer__top {
