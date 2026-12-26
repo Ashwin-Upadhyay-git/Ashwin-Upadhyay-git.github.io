@@ -201,7 +201,7 @@ header.wp-block-template-part {
 }
 
 .jongo-header__nav {
-	gap: 10px;
+	gap: 12px;
 	flex: 1 1 auto;
 	justify-content: flex-end;
 }
@@ -222,7 +222,7 @@ header.wp-block-template-part {
 
 .jongo-header__actions {
 	align-items: center;
-	gap: 10px;
+	gap: 12px;
 	margin: 0;
 }
 
@@ -387,7 +387,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-hero__copy h1 {
-	margin-top: 22px;
+	margin-top: 20px;
 	margin-bottom: 0;
 	max-width: 15ch;
 }
@@ -398,7 +398,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-hero__actions {
-	margin-top: 34px;
+	margin-top: 32px;
 	gap: 12px;
 }
 
@@ -454,7 +454,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-section-head .jongo-section-head__note {
-	margin-top: 18px;
+	margin-top: 16px;
 	max-width: 54ch;
 }
 
@@ -481,7 +481,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 	align-items: center;
 	justify-content: space-between;
 	gap: 16px;
-	padding: 15px 22px;
+	padding: 16px 24px;
 	border-bottom: 1px solid var(--wp--preset--color--line);
 }
 
@@ -507,7 +507,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 	align-items: center;
 	column-gap: 14px;
 	row-gap: 0;
-	padding: 17px 22px;
+	padding: 16px 24px;
 	margin: 0;
 	border-bottom: 1px solid var(--wp--preset--color--line);
 	transition: background-color 0.18s ease;
@@ -597,7 +597,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-showcase__top {
-	padding: 26px 24px 24px;
+	padding: 28px 28px 24px;
 }
 
 .jongo-showcase__logo {
@@ -665,7 +665,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-showcase__controls {
-	margin: 0 24px;
+	margin: 0 28px;
 	border-top: 1px solid var(--wp--preset--color--line);
 }
 
@@ -734,7 +734,7 @@ html[data-theme="dark"] .jongo-theme-toggle .wp-element-button::after {
 }
 
 .jongo-showcase__panel .jongo-stack__row {
-	padding: 15px 24px;
+	padding: 16px 28px;
 }
 
 .jongo-showcase__panel .jongo-stack__row:first-child {
@@ -987,7 +987,7 @@ html.jongo-js .jongo-reveal--bare:focus-visible {
 
 /* === services === */
 .jongo-services-list {
-	margin-top: 40px;
+	margin-top: 48px;
 	border-bottom: 1px solid var(--wp--preset--color--line);
 }
 
@@ -1124,7 +1124,7 @@ html.jongo-js .jongo-reveal--bare:focus-visible {
 
 .jongo-principle {
 	position: relative;
-	padding: 28px 28px 30px;
+	padding: 28px;
 	border-right: 1px solid var(--wp--preset--color--line);
 	border-bottom: 1px solid var(--wp--preset--color--line);
 }
@@ -1146,7 +1146,7 @@ html.jongo-js .jongo-reveal--bare:focus-visible {
 }
 
 .jongo-principle p {
-	margin: 10px 0 0;
+	margin: 8px 0 0;
 }
 
 .jongo-principle--1 {
@@ -1180,7 +1180,7 @@ html.jongo-js .jongo-reveal--bare:focus-visible {
 
 .jongo-step {
 	position: relative;
-	padding-top: 26px;
+	padding-top: 24px;
 	border-top: 1px solid var(--wp--preset--color--line);
 }
 
@@ -1253,14 +1253,14 @@ html.jongo-js .jongo-step.jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-cta h2 {
-	margin-top: 18px;
+	margin-top: 20px;
 	margin-bottom: 0;
 	max-width: 16ch;
 }
 
 .jongo-cta__lead {
 	margin-top: 0;
-	margin-bottom: 26px;
+	margin-bottom: 24px;
 	max-width: 40ch;
 }
 
@@ -1276,7 +1276,7 @@ html.jongo-js .jongo-cta .jongo-reveal__desc {
 html.jongo-js .jongo-cta .jongo-reveal.is-open .jongo-reveal__desc,
 html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 	margin-top: 0;
-	margin-bottom: 26px;
+	margin-bottom: 24px;
 }
 
 @media (hover: none) {
@@ -1286,7 +1286,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-cta__email {
-	margin-top: 18px;
+	margin-top: 16px;
 	margin-bottom: 0;
 }
 
@@ -1322,7 +1322,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-footer__brand p {
-	margin-top: 10px;
+	margin-top: 12px;
 	margin-bottom: 0;
 	max-width: 30ch;
 }
@@ -1340,7 +1340,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 	margin: 0;
 	padding-left: 0;
 	display: grid;
-	gap: 10px;
+	gap: 12px;
 }
 
 .jongo-footer__links li {
@@ -1348,8 +1348,8 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-footer__bottom {
-	margin-top: 56px;
-	padding-top: 22px;
+	margin-top: 48px;
+	padding-top: 24px;
 	border-top: 1px solid rgba(243, 241, 236, 0.16);
 	gap: 12px;
 }
@@ -1360,7 +1360,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 
 /* === inner pages === */
 .jongo-page-hero h1 {
-	margin-top: 22px;
+	margin-top: 20px;
 	margin-bottom: 0;
 	max-width: 19ch;
 }
@@ -1382,10 +1382,10 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 .jongo-page-hero__meta {
 	display: flex;
 	flex-wrap: wrap;
-	margin-top: 34px;
-	padding-top: 22px;
+	margin-top: 32px;
+	padding-top: 24px;
 	border-top: 1px solid var(--wp--preset--color--line);
-	gap: 14px 40px;
+	gap: 16px 40px;
 }
 
 .jongo-page-hero__meta p {
@@ -1409,17 +1409,17 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-service-detail__intro h2 {
-	margin-top: 16px;
+	margin-top: 20px;
 	margin-bottom: 0;
 }
 
-.jongo-service-detail__num p {
-	margin: 0 0 10px;
+.jongo-service-detail__num {
+	margin: 0;
 	font-variant-numeric: tabular-nums;
 }
 
 .jongo-service-detail__lead {
-	margin-top: 0;
+	margin-top: 16px;
 	margin-bottom: 0;
 	max-width: 52ch;
 }
@@ -1443,18 +1443,22 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 .jongo-caps {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
-	column-gap: 36px;
-	margin-top: 36px;
+	column-gap: 32px;
+	margin-top: 48px;
 }
 
 .jongo-caps > * {
 	margin-block-start: 0;
 }
 
+.jongo-pillars > * {
+	margin-block-start: 0;
+}
+
 .jongo-cap {
 	position: relative;
 	border-top: 1px solid var(--wp--preset--color--line);
-	padding: 24px 0 30px;
+	padding: 24px 0;
 }
 
 .jongo-cap h3 {
@@ -1486,7 +1490,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 
 .jongo-pillar {
 	position: relative;
-	padding-top: 26px;
+	padding-top: 24px;
 	border-top: 1px solid var(--wp--preset--color--line);
 }
 
@@ -1530,7 +1534,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-vm__block {
-	padding-top: 26px;
+	padding-top: 24px;
 	border-top: 3px solid var(--vm);
 }
 
@@ -1543,11 +1547,11 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-vm__block h3 {
-	margin: 0 0 14px;
+	margin: 0 0 12px;
 }
 
 .jongo-vm__block .jongo-statement {
-	margin: 0 0 14px;
+	margin: 0 0 12px;
 }
 
 .jongo-vm__block p {
@@ -1555,10 +1559,6 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 /* Contact page */
-.jongo-contact-card.is-style-panel {
-	padding: 32px;
-}
-
 .jongo-contact-fact {
 	padding-block: 20px;
 	border-top: 1px solid var(--wp--preset--color--line);
@@ -1585,7 +1585,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-next {
-	margin-top: 36px;
+	margin-top: 48px;
 	border-bottom: 1px solid var(--wp--preset--color--line);
 }
 
@@ -1628,7 +1628,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 .jongo-contact-form .wp-block-jetpack-contact-form {
 	display: grid;
 	grid-template-columns: minmax(0, 1fr);
-	gap: 18px;
+	gap: 20px;
 }
 
 .jongo-contact-form .grunion-label-required {
@@ -1682,7 +1682,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 }
 
 .jongo-contact-form .wp-block-button {
-	margin: 4px 0 0;
+	margin: 0;
 	justify-content: flex-start;
 }
 
@@ -1703,7 +1703,7 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 .jongo-intro__details {
 	display: grid;
 	grid-template-rows: 1fr;
-	margin-top: 28px;
+	margin-top: 24px;
 }
 
 .jongo-intro__details > * {
@@ -1725,7 +1725,7 @@ html:not(.jongo-js) .jongo-intro__more {
 html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 	grid-template-rows: 1fr;
 	opacity: 1;
-	margin-top: 28px;
+	margin-top: 24px;
 }
 
 .jongo-intro__details .wp-block-columns {
@@ -1733,7 +1733,7 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 }
 
 .jongo-intro .jongo-intro__more {
-	margin-top: 20px;
+	margin-top: 24px;
 }
 
 .jongo-intro .jongo-intro__more .wp-block-button {
@@ -1768,6 +1768,7 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 /* About page vision / mission columns. */
 .wp-block-columns.jongo-vm {
 	gap: 56px;
+	margin-top: 32px;
 }
 
 .wp-block-columns.jongo-vm .wp-block-column {
@@ -1784,29 +1785,7 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 
 /* Vertical rhythm for full-bleed tonal bands. */
 .jongo-band {
-	padding-block: var(--wp--preset--spacing--huge);
-}
-
-.wp-site-blocks .jongo-contact-strip {
-	padding-block: 12px;
-	border-bottom: 1px solid var(--wp--preset--color--line);
-}
-
-.jongo-contact-strip__inner {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	justify-content: space-between;
-	gap: 6px 24px;
-}
-
-.jongo-contact-strip__label,
-.jongo-contact-strip__email {
-	margin: 0;
-}
-
-.jongo-contact-strip__email a {
-	font-weight: 600;
+	padding-block: clamp(64px, 9vw, 96px);
 }
 
 .wp-block-columns.jongo-footer__top {
@@ -1828,12 +1807,8 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 }
 
 @media (max-width: 782px) {
-	.jongo-band {
-		padding-block: var(--wp--preset--spacing--xxxl);
-	}
-
 	.wp-block-columns.jongo-footer__top {
-		gap: 36px;
+		gap: 32px;
 	}
 
 	.wp-block-columns.jongo-hero__grid,
@@ -1846,11 +1821,27 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 	}
 
 	.wp-block-columns.jongo-vm {
-		gap: 36px;
+		gap: 40px;
 	}
 
 	.wp-block-columns.jongo-rail {
-		gap: 18px;
+		gap: 20px;
+	}
+
+	.jongo-services-list,
+	.jongo-steps,
+	.jongo-pillars,
+	.jongo-caps,
+	.jongo-next {
+		margin-top: 32px;
+	}
+
+	.is-style-panel {
+		padding: 24px;
+	}
+
+	.jongo-principle {
+		padding: 24px;
 	}
 
 	.jongo-hero__copy h1,
@@ -1889,11 +1880,7 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 
 	.jongo-steps {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
-		gap: 30px 24px;
-	}
-
-	.jongo-contact-card.is-style-panel {
-		padding: 24px;
+		gap: 28px 24px;
 	}
 }
 
@@ -1925,7 +1912,7 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 	}
 
 	.jongo-showcase__top {
-		padding: 22px 20px 20px;
+		padding: 24px 20px 20px;
 	}
 
 	.jongo-showcase__labels {
@@ -1942,7 +1929,7 @@ html.jongo-js .jongo-intro.is-open .jongo-intro__details {
 	}
 
 	.jongo-showcase__panel .jongo-stack__row {
-		padding: 14px 20px;
+		padding: 16px 20px;
 	}
 
 	.jongo-cta__actions .wp-block-button {
