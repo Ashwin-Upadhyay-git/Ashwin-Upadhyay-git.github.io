@@ -1290,6 +1290,11 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 	margin-bottom: 0;
 }
 
+.jongo-cta__email--start {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
 .is-style-on-deep .wp-element-button {
 	background-color: var(--wp--preset--color--on-deep);
 	color: var(--wp--preset--color--deep);
@@ -1573,6 +1578,11 @@ html.jongo-js .jongo-cta .jongo-reveal:hover .jongo-reveal__desc {
 	font-weight: 600;
 	letter-spacing: -0.02em;
 	line-height: 1.3;
+}
+
+.jongo-contact-bottom-email {
+  margin-top: 32px;
+  margin-bottom: 0;
 }
 
 .wp-site-blocks .jongo-contact-email a:not(.wp-element-button) {
